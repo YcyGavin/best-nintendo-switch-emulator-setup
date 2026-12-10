@@ -158,7 +158,7 @@ Most "game does not boot" reports are one of those two.
 
 ---
 
-*Nintendo Switch Emulator · Updated 2026-12-09 · Shared under the MIT License*
+*Nintendo Switch Emulator · Updated 2026-12-10 · Shared under the MIT License*
 
 
-Updated 2026-12-09.
+Updated 2026-12-10.
